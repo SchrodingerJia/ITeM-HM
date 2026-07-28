@@ -1,6 +1,6 @@
 # ITeM-HM: Harmony Knowledge Enhanced GUI Test Migration Approach ITeM
 
-[English](./README.md) | [中文](./README_zh.md)
+[English](README.md) | [中文](README_zh.md)
 
 We design an enhanced version of ITeM, referred to as **ITeM-HM**, which significantly improves migration effectiveness by addressing OpenHarmony-specific characteristics.
 

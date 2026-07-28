@@ -1,6 +1,6 @@
 # ITeM-HM：面向OpenHarmony的GUI测试迁移增强方法
 
-[English](./README.md) | [中文](./README_zh.md)
+[English](README.md) | [中文](README_zh.md)
 
 我们设计了ITeM的增强版本，称为 **ITeM-HM**，通过针对OpenHarmony特有特性进行优化，显著提升了迁移效果。
 
