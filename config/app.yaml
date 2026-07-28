@@ -1,0 +1,81 @@
+a11:
+  app: 'Alook'
+  apk_path: ''
+  appPackage: 'com.android.settings'
+  appActivity: 'com.android.settings.Settings'
+  hmPackage: 'alook.browser.com'
+  hmPage: 'EntryAbility'
+
+a12:
+  app: 'UC'
+  apk_path: ''
+  appPackage: 'com.UCMobile.intl'
+  appActivity: 'com.uc.browser.InnerUCMobile'
+  hmPackage: 'com.uc.mobile'
+  hmPage: 'EntryAbility'
+
+a21:
+  app: 'QQMusic'
+  apk_path: ''
+  appPackage: 'com.tencent.qqmusic'
+  appActivity: '.activity.AppStarterActivity'
+  hmPackage: 'com.tencent.hm.qqmusic'
+  hmPage: 'EntryAbility'
+  noReset: true
+
+a22:
+  app: 'Bilibili'
+  apk_path: ''
+  appPackage: 'tv.danmaku.bili'
+  appActivity: '.MainActivityV2'
+  hmPackage: 'yylx.danmaku.bili'
+  hmPage: 'EntryAbility'
+
+a31:
+  app: 'Meitu'
+  apk_path: ''
+  appPackage: 'com.mt.mtxx.mtxx'
+  appActivity: 'com.mt.mtxx.mtxx.MainActivity'
+  hmPackage: 'com.meitu.meitupic'
+  hmPage: 'MainAbility'
+
+a32:
+  app: 'BeautyCam'
+  apk_path: ''
+  appPackage: 'com.meitu.meiyancamera'
+  appActivity: 'com.meitu.myxj.home.activity.NewHomeActivity'
+  hmPackage: 'com.meitu.beautycam'
+  hmPage: 'AppAbility'
+
+a41:
+  app: 'JD'
+  apk_path: ''
+  appPackage: 'com.jingdong.app.mall'
+  appActivity: '.MainFrameActivity'
+  hmPackage: 'com.jd.hm.mall'
+  hmPage: 'EntryAbility'
+  noReset: true
+
+a42:
+  app: 'Booking'
+  apk_path: ''
+  appPackage: 'com.booking'
+  appActivity: '.identity.guest.AuthGuestActivity'
+  hmPackage: 'com.booking.harmonyapp'
+  hmPage: 'EntryAbility'
+  
+a51:
+  app: 'Rednote'
+  apk_path: ''
+  appPackage: 'com.xingin.xhs'
+  appActivity: '.index.v2.IndexActivityV2'
+  hmPackage: 'com.xingin.xhs_hos'
+  hmPage: 'EntryAbility'
+
+a52:
+  app: 'Weibo'
+  apk_path: ''
+  appPackage: 'com.sina.weibo'
+  appActivity: '.MainTabActivity'
+  hmPackage: 'com.sina.weibo.stage'
+  hmPage: 'EntryAbility'
